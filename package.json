@@ -1,0 +1,13 @@
+{
+  "name": "system-diagnostics",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node diagnostics.js --label default",
+    "report": "node diagnostics.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
